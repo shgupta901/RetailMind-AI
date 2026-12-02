@@ -51,11 +51,12 @@ RetailMind AI is an end-to-end retail intelligence platform developed incrementa
 | **16** | Product Variations & Promo Frames | Stable Diffusion img2img + curated frame interpolation | Scale campaign assets while retaining product identity | Strength / Guidance / Seeds / Asset curation | **Integrated** |
 | **17** | Voice Support & Multimodal Product Search | SpeechT5 + CLIP | Add spoken support and search by description/image | Grounded source text / Recall@K / Catalog versioning | **Generation Track Complete** |
 
-### Part G: Phase 7 - RAG & Retrieval Foundations (Day 18)
+### Part G: Phase 7 - RAG & Grounded Assistance (Days 18-19)
 
 | Day | Module | Architecture | Knowledge Sources | Evaluation | Status |
 |---|---|---|---|---|---|
 | **18** | Persistent Knowledge Base | LangChain + MiniLM embeddings + FAISS | Fashion catalog metadata + policy/FAQ docs | Top-K relevance / Hit@3 / source inspection | **Integrated** |
+| **19** | Grounded Q&A Assistant | FAISS retrieval + LangChain RAG + LLM API | Persisted Day-18 vector store | Correctness / Groundedness / Citations / Refusal | **Integrated** |
 
 ## Quick Start & Service Execution
 
