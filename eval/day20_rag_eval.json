@@ -1,0 +1,45 @@
+{
+  "questions": [
+    {
+      "id": "q01",
+      "question": "What should I do if my product arrives damaged?",
+      "reference_answer": "Follow the approved damaged-item/returns process in the store policy.",
+      "relevant_sources": [
+        "data/policies/damaged_items.md",
+        "data/policies/returns.md"
+      ]
+    },
+    {
+      "id": "q02",
+      "question": "How does a refund work?",
+      "reference_answer": "Use the refund procedure and timing stated in the approved refund policy.",
+      "relevant_sources": [
+        "data/policies/refunds.md"
+      ]
+    },
+    {
+      "id": "q03",
+      "question": "Find black casual shoes for everyday use.",
+      "reference_answer": "Return matching catalog products with black colour and casual/everyday usage.",
+      "relevant_sources": [
+        "data/styles.csv"
+      ]
+    },
+    {
+      "id": "q04",
+      "question": "What warranty information is available?",
+      "reference_answer": "Answer only from the approved warranty policy.",
+      "relevant_sources": [
+        "data/policies/warranty.md"
+      ]
+    },
+    {
+      "id": "q05",
+      "question": "What are the shipping rules?",
+      "reference_answer": "Answer from the approved shipping policy.",
+      "relevant_sources": [
+        "data/policies/shipping.md"
+      ]
+    }
+  ]
+}
