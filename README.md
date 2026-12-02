@@ -59,11 +59,12 @@ RetailMind AI is an end-to-end retail intelligence platform developed incrementa
 | **19** | Grounded Q&A Assistant | FAISS retrieval + LangChain RAG + LLM API | Persisted Day-18 vector store | Correctness / Groundedness / Citations / Refusal | **Integrated** |
 | **20** | Advanced RAG Quality Layer | Hybrid retrieval + RRF + Cross-Encoder + RAGAS | Knowledge base + curated Q&A set | Hit@5 / MRR / Faithfulness / Answer Relevance | **Integrated** |
 
-### Part H: Phase 8 - Agentic Retail Operations (Day 21)
+### Part H: Phase 8 - Agentic Retail Operations (Days 21-22)
 
 | Day | Module | Architecture | Operational Data | Actions | Status |
 |---|---|---|---|---|---|
 | **21** | Order & Inventory Agent | LangChain tools + LLM function calling | UCI Online Retail II transactions | Read-only order/inventory lookups + RAG bridge | **Integrated** |
+| **22** | Multi-Agent Support Workflow | LangGraph router + supervisor + specialist agents | Day-19 RAG + Day-21 tools | Multi-step support/order/inventory orchestration | **Milestone Integrated** |
 
 ## Quick Start & Service Execution
 
